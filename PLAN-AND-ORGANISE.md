@@ -1,0 +1,1 @@
+Plan your days, organize your priorities, and stay on top of your goals with a simple and calming space designed to make studying feel more focused, structured, and manageable. Turn your plans into progress and create a routine that works for you.
